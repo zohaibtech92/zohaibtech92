@@ -60,7 +60,7 @@
 ---
 
 ### 📊 GitHub Analytics
-![Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=zohaibtech92&show_icons=true&theme=tokyonight&hide_border=true)
+![Stats](https://github-stats-extended.vercel.app/api?username=zohaibtech92&show_icons=true&theme=tokyonight&hide_border=true)
 
 ### 📡 Let's Connect
 <p align="center">
