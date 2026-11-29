@@ -62,11 +62,6 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/zohaibtech92?style=flat-square&color=7aa2f7" alt="GitHub Followers" />
-  <img src="https://komarev.com/ghpvc/?username=zohaibtech92&color=7aa2f7&style=flat-square" alt="Profile Views" />
-</p>
-
-<p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=zohaibtech92&show_icons=true&theme=tokyonight&hide_border=true" height="175" alt="GitHub Stats" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zohaibtech92&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
 </p>
@@ -76,7 +71,8 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zohaibtech92&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="GitHub Trophies" />
+  <img src="https://github-stats-extended.vercel.app/api?username=zohaibtech92&show_icons=true&theme=tokyonight&hide_border=true" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zohaibtech92&layout=compact&theme=tokyonight&hide_border=true" height="170" />
 </p>
 ### 📡 Let's Connect
 <p align="center">
