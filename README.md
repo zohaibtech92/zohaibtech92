@@ -61,7 +61,7 @@
 
 ### 📊 GitHub Analytics
 ![Stats](https://github-stats-extended.vercel.app/api?username=zohaibtech92&show_icons=true&theme=tokyonight&hide_border=true)
-
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=zohaibtech92&layout=compact&theme=tokyonight&hide_border=true)
 ### 📡 Let's Connect
 <p align="center">
   <a href="https://www.linkedin.com/in/zohaibtech">
