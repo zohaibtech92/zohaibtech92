@@ -55,6 +55,7 @@
 | Project | What it does |
 | --- | --- |
 | **[House Price Prediction](https://github.com/zohaibtech92/house-price-prediction-linreg)** | Linear regression model on the Ames housing dataset with feature scaling, missing-value handling, and coefficient interpretation |
+| **[Titanic Survival Prediction](https://github.com/zohaibtech92/titanic-survival-logreg)** | Predicting passenger survival with logistic regression in Python: missing data, categorical encoding, and classification metrics explained step by step. |
 
 
 ---
