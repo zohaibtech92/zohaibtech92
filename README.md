@@ -20,7 +20,7 @@
 - 🧬 Software developer with a background in the **MERN stack**, currently building skills in 
 **data engineering, Python, and AI/ML** — with a long-term focus on agentic AI systems.
 - 🛠️ Languages: Python, plus JavaScript (MERN stack)
-      Data work: pandas, numpy, Jupyter Notebook, matplotlib, seaborn
+      Data work: pandas, numpy, Jupyter Notebook, matplotlib, seaborn, scikit learn
       Databases: PostgreSQL, SQLite, Supabase, MongoDB
       Web: React, Node.js
       Environment: Linux (WSL Ubuntu on Windows) and Git/GitHub
@@ -31,7 +31,7 @@
 ### 🧠 Tech Arsenal
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,postgres,docker,git,github,linux,react,nodejs&theme=dark" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=py,js,sklearn,postgres,sqlite,supabase,mongodb,react,nodejs,linux,git,github&theme=dark" alt="Tech stack" />
   </a>
 </p>
 ---
