@@ -56,7 +56,7 @@
 | --- | --- |
 | **[House Price Prediction](https://github.com/zohaibtech92/house-price-prediction-linreg)** | Linear regression model on the Ames housing dataset with feature scaling, missing-value handling, and coefficient interpretation |
 | **[Titanic Survival Prediction](https://github.com/zohaibtech92/titanic-survival-logreg)** | Predicting passenger survival with logistic regression in Python: missing data, categorical encoding, and classification metrics explained step by step. |
-| **[Titanic Survival Prediction](https://github.com/zohaibtech92/titanic-survival-logreg)** | Predicting passenger survival with logistic regression in Python: missing data, categorical encoding, and classification metrics explained step by step. |
+| **[Customer Churn Prediction](https://github.com/zohaibtech92/customer-churn-prediction)** | End-to-end customer churn prediction pipeline using PostgreSQL, Python, and scikit-learn. Compares Logistic Regression, Random Forest, and XGBoost/LightGBM with cost-sensitive threshold tuning, SHAP explainability, FastAPI serving, pytest, and Docker packaging. |
 
 
 ---
