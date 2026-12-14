@@ -20,10 +20,10 @@
 - 🧬 Software developer with a background in the **MERN stack**, currently building skills in 
 **data engineering, Python, and AI/ML** — with a long-term focus on agentic AI systems.
 - 🛠️ Languages: Python, plus JavaScript (MERN stack)
-      Data work: pandas, numpy, Jupyter Notebook, matplotlib, seaborn, scikit learn
-      Databases: PostgreSQL, SQLite, Supabase, MongoDB
-      Web: React, Node.js
-      Environment: Linux (WSL Ubuntu on Windows) and Git/GitHub
+      - Data work: pandas, numpy, Jupyter Notebook, matplotlib, seaborn, scikit learn
+      - Databases: PostgreSQL, SQLite, Supabase, MongoDB
+      - Web: React, Node.js
+      - Environment: Linux (WSL Ubuntu on Windows) and Git/GitHub
 - 📚 Data Engineering fundamentals (ETL lifecycle, distributed systems concepts, SQL), Python, Data Structures & Algorithms, AI/ML foundations, working toward agentic AI systems, Linux & cloud fundamentals
 
 ---
