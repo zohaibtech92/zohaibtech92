@@ -42,7 +42,7 @@
 | Project | What it does |
 | --- | --- |
 | **[Ecommerce Website](https://github.com/zohaibtech92/ecommerce-website)** | Full-stack online store with product listings, cart, and user accounts built on the MERN stack |
-| **[My Portfolio]([(https://zohaibtech.vercel.app/)])** | My Portfolio website, showcase my skills, projects and achivements. Integrated AI that generate about me. |
+| **[My Portfolio](https://zohaibtech.vercel.app/)** | Personal portfolio website showcasing my skills, projects, and achievements, featuring an integrated AI tool that generates my bio. |
 
 #### 🗄️ Data Engineering
 | Project | What it does |
